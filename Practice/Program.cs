@@ -57,6 +57,7 @@ using ConsoleApp1.CSharp_Basics.Strings;
 using ConsoleApp1.CSharp_Basics.Structure;
 using ConsoleApp1.CSharp_Basics.Tuples;
 using ConsoleApp1.CSharp_Basics.UserInput;
+using ConsoleApp1.Data_StructuresAND_Algorithms.Recursion;
 using ConsoleApp1.Design_Patterns;
 using System;
 using System.Collections.Generic;
@@ -164,7 +165,9 @@ namespace ConsoleApp1
             //partioning_op.Run();
             // Conversion_OP.Run();
             //Casting.Run();
-            Singleton.Run();
+            //Singleton.Run();
+            //Nested_For_loop.Run();
+            learnRecurssion.Run();
         }
     }
 }

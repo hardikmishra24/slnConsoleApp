@@ -103,6 +103,7 @@
     <Compile Include="CSharp Basics\LINQ\SyntaxandWhere\Method_Syntax.cs" />
     <Compile Include="CSharp Basics\LINQ\SyntaxandWhere\Query_Syntax.cs" />
     <Compile Include="CSharp Basics\LINQ\Orderby\Thenby\_Thenby.cs" />
+    <Compile Include="CSharp Basics\Loops\Nested_For_loop.cs" />
     <Compile Include="CSharp Basics\OOPS\Encapsulation\AcessModifier\Bank.cs" />
     <Compile Include="CSharp Basics\OOPS\Inheritance\Access_Modifiers.cs" />
     <Compile Include="CSharp Basics\OOPS\Inheritance\BaseKey.cs" />
@@ -155,7 +156,9 @@
     <Compile Include="CSharp Basics\Tuples\learnTuple.cs" />
     <Compile Include="CSharp Basics\Tuples\LearnValueTuple.cs" />
     <Compile Include="CSharp Basics\UserInput\User_input.cs" />
-    <Compile Include="Data_StructuresAND_Algorithms\Learn_Arrays.cs" />
+    <Compile Include="Data_StructuresAND_Algorithms\Array\Learn_Arrays.cs" />
+    <Compile Include="Data_StructuresAND_Algorithms\Recursion\learnRecurssion.cs" />
+    <Compile Include="Data_StructuresAND_Algorithms\Time_Complexity.cs" />
     <Compile Include="Design_Patterns\Singleton.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
