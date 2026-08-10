@@ -22,7 +22,7 @@ namespace ConsoleApp1.Data_StructuresAND_Algorithms.Recursion
             }
 
             Console.WriteLine(n);
-            Print(n+ 1);
+            Print(n+ 1);  // In the function call Print this is the last statement which runs. This is called tail recurssion.
         }
     }
 }
