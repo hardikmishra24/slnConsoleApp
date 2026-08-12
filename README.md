@@ -150,7 +150,6 @@ git clone https://github.com/hardikmishra24/CSharp_Learning.git
 * Design Patterns
 
 ## Author
-
 Hardik Mishra
 
 Learning C# and .NET development through hands-on coding and practical examples.
