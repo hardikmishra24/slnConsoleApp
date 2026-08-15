@@ -168,7 +168,8 @@ namespace ConsoleApp1
             //Singleton.Run();
             //Nested_For_loop.Run();
             //learnRecurssion.Run();
-            Fibonacci_Num.Run();
+            //Fibonacci_Num.Run();
+            BinarySearch.Run();
         }
     }
 }
